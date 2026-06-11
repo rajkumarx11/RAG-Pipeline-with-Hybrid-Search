@@ -1,0 +1,6 @@
+{
+  "name": "RAG Pipeline Dashboard",
+  "description": "An interactive management and evaluation dashboard for RAG (Retrieval-Augmented Generation) pipelines, showcasing real-time retrieval parameters, semantic ingestion pathways, hybrid search, and cross-encoder validation metrics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
